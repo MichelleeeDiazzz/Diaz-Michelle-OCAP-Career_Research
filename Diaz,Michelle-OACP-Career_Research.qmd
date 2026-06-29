@@ -1,0 +1,93 @@
+---
+title: "Career Research Essay: Preparing for Careers in Omnichannel Retailing and E-Commerce"
+author: "Michelle Diaz"
+date: June 28, 2026
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Introduction
+
+Omnichannel retailing is the bridge between physical and digital retail spaces. The digital space isn't just growing, we are in the thick of it, so the real question becomes how companies continue to engage customers online while still appealing to them in physical stores. Omnichannel strategies support these efforts by creating a seamless integration of online and offline experiences. The goal is for both spaces to live symbiotically, each working to support the other rather than competing. A central focus is delivering consistent and personalized interactions across the various customer touch points. Retailers are learning that unifying data streams, optimizing inventory, and enabling real-time engagement is far more beneficial than choosing one channel over another. This shift calls for a new kind of retail professional, one who understands data, analytics, strategic insight, and creativity.[^1] For this reason, omnichannel thinking is highly relevant to modern marketing and retail careers, as professionals must continually adapt and conceptualize newer business strategies. To explore these career paths, I researched three roles at REVOLVE, a data-driven premium fashion e-commerce company: Merchandising Analyst, Retention Marketing Specialist, and Performance Marketing Specialist.
+
+[^1]: Even when a first job is not titled "omnichannel," many modern retail and marketing roles now require omnichannel thinking across online and offline channels.
+
+::: callout-note
+## About the Company
+
+All three roles researched are based at **REVOLVE**, a next-generation fashion retailer for Millennial and Gen Z consumers. REVOLVE operates as a premium, data-driven e-commerce platform, making it a strong example of the intersection of fashion, marketing, and analytics that defines modern omnichannel retail.
+:::
+
+## Summary of Job Postings
+
+::: panel-tabset
+### Merchandising Analyst
+
+**REVOLVE — Cerritos, CA \| \$75,000–\$80,000/yr**
+
+The Merchandising Analyst is responsible for analyzing macro and micro merchandising trends across categories and brands to identify growth opportunities. The role supports the Buying and Planning teams by delivering data-driven insights that inform seasonal strategies, optimize assortment decisions, and guide pricing and inventory. Core responsibilities include evaluating seasonal performance, tracking sell-through, preparing reports on market shifts and competitor positioning, and presenting data visualizations to leadership. The position prefers experience in fashion, e-commerce, or consumer trend analytics.
+
+### Retention Marketing Specialist
+
+**REVOLVE — Cerritos, CA \| \$70,340–\$75,000/yr**
+
+The Retention Marketing Specialist is an analytically driven role focused on using business intelligence and customer data to inform retention strategy. Responsibilities include supporting email, SMS, mobile push, and loyalty channels; performing customer segmentation and customer lifetime value analysis; running A/B tests; and building automated reports of key performance metrics. The role centers on keeping customers engaged and returning through data-driven, personalized campaigns. It prefers experience with SQL, Tableau, Google Analytics, and e-commerce marketing.
+
+### Performance Marketing Specialist
+
+**REVOLVE — Cerritos, CA \| \$75,000–\$90,000/yr**
+
+The Performance Marketing Specialist executes strategy for paid social and affiliate marketing channels in line with business KPIs and growth goals. The role involves analyzing channel performance, A/B testing creative and bid strategies, building advertising audiences from first- and third-party data, implementing marketing pixels and product feeds, and supporting Instagram Shop and direct-checkout features. It also includes cultivating affiliate relationships and reporting on campaign effectiveness. The posting notes that e-commerce apparel experience is a plus.
+:::
+
+## Skills and Knowledge Required
+
+The main theme seen throughout the job postings is the importance of having strong technical skills, or at least training in them, as many of these roles require them. These skills range from Excel, Tableau, and SQL to Python and Google Analytics 4. Clearly, there is a demand in the job market for these transferable technical abilities, and candidates who can work confidently with data and analytics tools hold a real advantage. Notably, SQL appeared as a preferred qualification across all three postings, signaling that data-query skills are increasingly valued even in marketing and merchandising roles.
+
+However, technical skills alone are not enough. Without soft skills such as communication, presentation, attention to detail, and cross-functional collaboration, the data is just numbers. Numbers without context hold little value on their own; it is the soft skills that turn raw data into the meaningful insights needed to bring strategies to life. Across all three postings, REVOLVE consistently emphasized the ability to present findings to leadership, collaborate across teams, and work independently in a fast-paced environment, showing that employers want professionals who can both analyze data and clearly communicate what it means.
+
+::: callout-tip
+## Key Takeaway
+
+The strongest candidates combine **both** skill sets: the technical ability to analyze data *and* the soft skills to communicate and act on it. In fashion e-commerce, being able to run the numbers is only half the job; translating them into strategy is what creates value.
+:::
+
+## Connection to This Course and the MSDM Program
+
+All three roles draw on objectives I am learning in this course and from previous courses throughout the MSDM program. Topics that translate directly into these careers include Shopify store development, product catalog development, Google Analytics 4, Google Merchant Center, Google Shopping Ads, omnichannel customer experience, retail strategy, online merchandising, product data and listings, customer journey analysis, and retail analytics, along with broader program skills such as digital marketing, marketing analytics, consumer behavior, marketing research, data visualization, and strategic marketing.
+
+For the **Retention Marketing Specialist** role, the main purpose is to synthesize business intelligence and trend data to inform retention strategy — in simple terms, finding ways to keep customers coming back and using data to understand what brings them back. Strategic marketing, Google Analytics 4, Google Shopping Ads, customer journey analysis, and consumer behavior are the topics that best support this role. Together, they build the ability to understand why and how to keep a customer satisfied and returning, and to read analytic reports and translate them into the strategies this role requires.
+
+For the **Merchandising Analyst** role, the topics that best support a transition into this position are Google Merchant Center, product catalog development, online merchandising, consumer behavior, marketing research, and retail analytics and strategy. These capture the main purpose of the role, which is to analyze high-level macro trends across the business and support the buying and planning teams with data-driven insights. The market forecasting course in the program is especially relevant here, as it provides insight into trends, seasonality, and product life cycles that apply directly to fashion merchandising.
+
+For the **Performance Marketing Specialist** role, the main purpose is to execute strategy for paid social and affiliate marketing channels, analyze the performance and data of those channels, and deploy A/B tests for creative and bid strategies. The course and program skills that translate best into this position include digital marketing, data visualization, marketing analytics, retail analytics, and Google Analytics 4. Beyond the coursework, my Google Ads and SEMrush certifications give me direct, hands-on experience with the paid-media and campaign-reporting work this role requires, and this course's focus on Google Shopping Ads and Google Merchant Center connects closely to the role's emphasis on product feeds and marketing pixels.
+
+Seeing these job descriptions reinforces the true value of pursuing a degree in this field and the benefit of these courses. Combined with my prior undergraduate studies in fashion merchandising and consumer affairs, this program is building a strong, well-rounded foundation toward my preferred career.
+
+## Personal Career Reflection
+
+My long-term goal is to move into a role similar to **Merchandising Analyst**, which aligns closely with my undergraduate focus in fashion merchandising. A strong stepping-stone toward that goal would be a role like the Merchandising Operations Assistant, which supports the day-to-day execution of digital merchandising, managing product placements, maintaining merchandising tools, auditing on-site accuracy, and coordinating cross-functional projects. A position like this would let me build hands-on experience with the operational and product-data side of merchandising before advancing into a more analytical, strategy-focused role.
+
+My academic background gives me a well-rounded foundation for this path. My undergraduate coursework in fashion merchandising (retail methods, fashion forecasting, and fashion product development) and consumer affairs (consumer behavior, consumer dynamics, and consumer life skills), combined with the data and analytics training in the MSDM program, positions me at the intersection of fashion and data, which is exactly where these REVOLVE roles operate.
+
+In terms of current strengths, I am confident in my Excel and data analysis skills, and I hold Google Ads and SEMrush certifications that demonstrate hands-on experience with digital marketing tools. The skills I still need to develop include SQL, data visualization tools such as Tableau and Looker, and overall fluency in data analytics terminology. Notably, SQL appeared as a preferred qualification across all three job postings I reviewed, so strengthening it would directly improve my competitiveness for these roles.
+
+To prepare, I plan to update my resume to reflect the new skills and projects I've gained, and to build an online portfolio that showcases my work, including the Shopify store I built, the customer journey analysis I completed for the CPP Farm Store consulting project, and the analytics work from my MSDM courses. Networking events, especially those focused on digital marketing, will also help me make connections and practice talking about my experience. The one specific action I plan to take this semester is to actively apply to internships and entry-level roles, such as a merchandising operations or assistant position, so I can gain real-world experience that bridges my studies and my long-term goal of becoming a Merchandising Analyst.
+
+## References
+
+The three job postings reviewed for this essay were sourced from REVOLVE Careers:
+
+1.  Merchandising Analyst — REVOLVE (Requisition ID: 3013). <https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02835ad7-1b2e-4eb2-9773-3454d03b1a3e&ccId=19000101_000001&type=MP&lang=en_US&jobId=559545>
+2.  Retention Marketing Specialist — REVOLVE (Requisition ID: 3149). \<hhttps://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02835ad7-1b2e-4eb2-9773-3454d03b1a3e&ccId=19000101_000001&type=MP&lang=en_US&jobId=563864\>
+3.  Performance Marketing Specialist — REVOLVE (Requisition ID: 3322). \<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02835ad7-1b2e-4eb2-9773-3454d03b1a3e&ccId=19000101_000001&type=MP&lang=en_US&jobId=569518.
+
+## Appendix
